@@ -11,5 +11,6 @@ try:
     with engine.connect() as conn:
         print("Database connection established successfully!")
 except Exception as e:
-    print("Database connection failed:", e)
+    print("Database's connection failed:", e)
     engine = None  
+    
